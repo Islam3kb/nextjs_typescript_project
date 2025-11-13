@@ -1,0 +1,103 @@
+{
+    "courses": [
+        {
+            "id": 1,
+            "title": "Guitar Fundamentals",
+            "slug": "guitar-fundamentals",
+            "description": "Learn the basics of playing guitar with our comprehensive beginner's course.",
+            "price": 99.99,
+            "instructor": "John Doe",
+            "isFeatured": true,
+            "image": "/courses/guitar.jpg"
+        },
+        {
+            "id": 2,
+            "title": "Piano for Beginners",
+            "slug": "piano-for-beginners",
+            "description": "Start your musical journey with foundational piano skills taught by expert instructors.",
+            "price": 109.99,
+            "instructor": "John Smith",
+            "isFeatured": false,
+            "image": "/courses/piano.jpg"
+        },
+        {
+            "id": 3,
+            "title": "Advanced Vocal Techniques",
+            "slug": "advanced-vocal-techniques",
+            "description": "Enhance your singing with advanced cocal techniques for intermediate to advanced vocal techniques for intermediate to advanced learners.",
+            "price": 119.99,
+            "instructor": "Emily Johnson",
+            "isFeatured": true,
+            "image": "/courses/vocallist.jpg"
+        },
+        {
+            "id": 4,
+            "title": "Durmming Mastery",
+            "slug": "drummming-mastery",
+            "description": "Master the drums with our comprehensive course covering all skill levels.",
+            "price": 129.99,
+            "instructor": "Mike Brown",
+            "isFeatured": false,
+            "image": "/courses/drumming.jpg"
+        },
+        {
+            "id": 5,
+            "title": "Jazz Improvisation",
+            "slug": "jazz-improvisation",
+            "description": "Learn the art of jazz improvistion with this course designed for all levels.",
+            "price": 139.99,
+            "instructor": "Chris Davis",
+            "isFeatured": false,
+            "image": "/courses/guitar.jpg"
+        }, {
+    "id": 5,
+    "title": "Guitar Genius",
+    "slug": "guitar-genius",
+    "description": "Learn acoustic and electric guitar techniques from beginner to advanced level.",
+    "price": 149.99,
+    "instructor": "Sarah Lee",
+    "isFeatured": false,
+    "image": "/courses/guitar.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Piano Perfection",
+    "slug": "piano-perfection",
+    "description": "Develop your piano skills and learn to play classical, jazz, and pop tunes.",
+    "price": 139.99,
+    "instructor": "David Kim",
+    "isFeatured": false,
+    "image": "/courses/piano.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Vocal Training Essentials",
+    "slug": "vocal-training-essentials",
+    "description": "Improve your vocal range, tone, and breathing techniques with guided exercises.",
+    "price": 119.99,
+    "instructor": "Emma Wilson",
+    "isFeatured": true,
+    "image": "/courses/vocals.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Music Production Masterclass",
+    "slug": "music-production-masterclass",
+    "description": "Learn to produce, mix, and master your own tracks using professional tools.",
+    "price": 159.99,
+    "instructor": "James Carter",
+    "isFeatured": true,
+    "image": "/courses/production.jpg"
+  },
+  {
+    "id": 9,
+    "title": "DJ Performance Pro",
+    "slug": "dj-performance-pro",
+    "description": "Become a pro DJ — learn beat matching, mixing, and live performance techniques.",
+    "price": 134.99,
+    "instructor": "Liam Roberts",
+    "isFeatured": true,
+    "image": "/courses/dj.jpg"
+  }
+    ]
+}
